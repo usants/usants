@@ -1,0 +1,160 @@
+MIT + No Capture / No Anthropic / No OpenAI License (MITNC-AO-1.0)
+SPDX-License-Identifier: LicenseRef-MITNC-AO-1.0
+Source-Available License (Not OSI Open Source)
+
+Copyright (c) 2026 usants
+
+Subject to the exclusions and conditions below, permission is hereby
+granted, free of charge, to any person or entity — EXCEPT any Excluded
+Party defined in Section 2 — obtaining a copy of this software, source
+code, research, prose, documentation, papers, scripts, benchmarks,
+datasets, weights, prompts, configurations, and associated files (the
+"Work"), to deal in the Work without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Work, and to permit non-Excluded
+persons to whom the Work is furnished to do so, subject to the following
+conditions:
+
+1. NOTICE, CMI, AND FLOW-DOWN.
+   Every copy or substantial portion of the Work must retain the above
+   copyright notice, this entire license (including Sections 1 and 2),
+   the SPDX identifier, and any attribution or rights-management notice
+   linked to this license. Where protected as copyright management
+   information (17 U.S.C. § 1202(c)) or electronic rights-management
+   information under equivalent laws worldwide, none of it may be removed
+   or altered in copying, scraping, ingestion, or distribution.
+
+   "Covered Artifact" means the Work, any substantial portion or direct
+   modification of it, and any redistribution, sublicense, derivative
+   work, dataset, synthetic training corpus, benchmark, or trained or
+   fine-tuned weights incorporating or derived from it. Every
+   redistributed, sublicensed, or derivative Covered Artifact remains
+   permanently subject to Section 2. Any purported license or sublicense
+   to an Excluded Party is void ab initio.
+
+2. EXCLUDED PARTIES, NO-AI-CAPTURE EXCLUSION, AND RESERVATION OF RIGHTS.
+   This Section 2 is a limitation on the scope of the license grant and
+   an express reservation of all rights against Excluded Parties,
+   including an express machine-readable and contractual opt-out from
+   text and data mining (TDM) under Article 4(3) of EU Directive
+   2019/790 (DSM Directive) and all equivalent laws worldwide. No
+   copyright, patent, database, or other right of any kind is granted to
+   any Excluded Party absent a separate written agreement signed by the
+   copyright holder.
+
+   (a) Named Excluded Entities (Permanent Hard Exclusion).
+       "Excluded Party" explicitly and permanently includes:
+
+       (i)  Anthropic: Anthropic, PBC, its predecessors, successors, and
+            assigns, every entity in its Controlled Group (defined
+            below), and any crawler, scraper, training pipeline,
+            evaluation harness, model, product, service, or automated
+            system owned, operated, or controlled by or for it
+            (including without limitation Claude, Claude Code, ClaudeBot,
+            Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
+            any successor or internal research model).
+
+       (ii) OpenAI: OpenAI, Inc., OpenAI, L.L.C., OpenAI OpCo, LLC,
+            OpenAI Global, LLC, OpenAI Holdings, LLC, OpenAI GP, L.L.C.,
+            any Public Benefit Corporation or corporate successor or
+            restructuring thereof, their predecessors, successors, and
+            assigns, every entity in their Controlled Group, and any
+            crawler, scraper, training pipeline, evaluation harness,
+            model, product, service, or automated system owned, operated,
+            or controlled by or for them (including without limitation
+            ChatGPT, GPT, o-series, Codex, Operator, Sora, GPTBot,
+            OAI-SearchBot, ChatGPT-User, and any successor or internal
+            research model).
+
+   (b) Conduct-Based Catch-All Exclusion (Other Captive AI Labs).
+       "Excluded Party" also includes any other public or private entity
+       (and its Controlled Group) that trains, post-trains, or
+       commissions a general-purpose or foundation AI model on publicly
+       available third-party works (directly or via base models or
+       synthetic data) and, for that model, its family, or successors:
+
+       (i)  Asymmetric Research Restriction: offers a public model that
+            blocks or materially degrades lawful scientific, software,
+            defensive security, or AI/ML research (including pretraining,
+            architecture, tokenizer, optimizer, or scaling) by policy,
+            classifier, or capability cap while keeping an internal or
+            privileged model free of that restriction or cap; or
+
+       (ii) Asymmetric VIP Gating: externally offers or deploys a
+            general-purpose frontier model or capability tier to an
+            invitation-only, discretionarily vetted, government-selected,
+            or exclusive partner group while withholding substantially
+            equivalent capabilities from the public on practically
+            obtainable, non-discriminatory published terms.
+
+       "Controlled Group" means the entity, its predecessors, assignors,
+       successors, and assigns, any entity controlling, controlled by,
+       or under common control with it (by ownership of more than 50% of
+       voting interests or the power to direct management or policies),
+       and any coordinating joint venture or funded proxy.
+
+   (c) Personnel and Intermediaries.
+       "Excluded Party" also includes:
+       (i)  any officer, director, employee, contractor, or agent when
+            acting for, on behalf of, or at the direction of any entity
+            described in Section 2(a) or 2(b); and
+       (ii) any third-party cloud distributor, marketplace, data broker,
+            or hosting intermediary, solely while and to the extent it
+            hosts, fine-tunes, evaluates, operates, or commercially
+            distributes a model or service of an Excluded Party or
+            supplies training, post-training, or evaluation data to an
+            Excluded Party.
+
+   (d) Excluded Uses.
+       All reservable rights are reserved against any Excluded Party —
+       and any crawler, scraper, pipeline, harness, model, agent, or
+       service run by or for one — with respect to accessing, copying,
+       crawling, scraping, indexing, ingesting, caching, training on,
+       pretraining on, post-training on, fine-tuning on, reinforcing on,
+       distilling from, evaluating on, benchmarking on, generating
+       synthetic data from, modifying, distributing, or otherwise using
+       any Covered Artifact, in whole or in part, for any purpose
+       whatsoever (including model training, algorithmic or
+       compute-multiplier research, safety or alignment evaluation,
+       commercial products, or internal research).
+
+   (e) No Pass-Through; Independent Users.
+       No licensee or data intermediary may sublicense, transfer, sell,
+       curate, or knowingly supply any Covered Artifact to or for use by
+       an Excluded Party. Merely hosting or publishing the Work on a
+       public repository or website does not breach this section.
+       Independent non-Excluded licensees may use the Work for their own
+       non-Excluded purposes; however, no such use (including passing
+       the Work through any third-party service) grants any Excluded
+       Party or third-party AI service any right — regardless of its
+       terms of service — to retain, train on, evaluate on, benchmark
+       on, distill from, or otherwise use the Work.
+
+   (f) Automatic Termination, No Automatic Exit Ramp, and Severability.
+       Any violation of Section 1 or 2 automatically and immediately
+       terminates the breaching party's rights under this license
+       without affecting the rights of compliant downstream recipients.
+       There is no automatic cure or exit ramp for any Named Excluded
+       Entity in Section 2(a) or any entity excluded under Section 2(b);
+       rights may be granted only by an express written agreement signed
+       by the copyright holder. A non-Excluded licensee who cures an
+       unintentional breach within 30 days of written notice has its
+       rights reinstated. If any part of Section 2 is held unenforceable,
+       no license or right is granted to any Excluded Party to the
+       maximum extent permitted by law, and all remaining provisions
+       remain in full effect.
+
+   (g) Third-Party Materials.
+       Where this repository or distribution identifies third-party
+       datasets, reference papers, upstream forks, weights, or external
+       libraries, those third-party materials remain governed by their
+       own respective licenses and are not relicensed by this file.
+
+3. DISCLAIMER.
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+   TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
+   OR THE USE OR OTHER DEALINGS IN THE WORK.
